@@ -1,0 +1,4 @@
+file	address	date_utc	sha256	note
+repo-55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618.zip	https://codeload.github.com/safety-research/how-ai-impacts-skill-formation/zip/55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618	2026-12-11T15:57Z	cf50eb965bdd0bd4e2a9ce2e504b39db8c500674fcfc5413ab59a5385e60a213	authors repository, current main, 51 annotated transcripts
+paper-v3/2601.20245v3.pdf	https://arxiv.org/pdf/2601.20245v3	2026-12-11	84686404d2a8687c13b5b2cc1731aecefbb5a45a87bac85b614bcc0d95ea9a9d	arXiv v3 of 23 Nov 2026
+paper-v2 (not copied)	https://arxiv.org/pdf/2601.20245v2	2026-11-17	769399c218d2471cea9b348aa6d9b16c052652fa1e832d32a32e5825fc03b535	arXiv v2, the version scored, read in place

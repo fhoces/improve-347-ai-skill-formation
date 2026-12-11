@@ -1,0 +1,17 @@
+MADE UP, FOR EXECUTION ONLY: results of the unit tests on toy files
+passed	arm sizes
+passed	means
+passed	difference
+passed	pooled d (sp = 1)
+passed	pooled t p, closed form t and df 4
+passed	pooled t p, second implementation
+passed	OLS effect = diff / sd(all)
+passed	OLS CI t-based and symmetric
+passed	Welch equals pooled when sds and sizes are equal
+passed	no effect: difference 0
+passed	no effect: p = 1
+passed	no effect: OLS effect 0
+passed	quiz switch: difference 4
+passed	calibration exact on a line
+passed	tick below zero negated
+overall	passed

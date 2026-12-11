@@ -1,0 +1,9 @@
+pdf,panel,arm,centre,bar_low,bar_high,ticks_used,calib_max_resid
+1.pdf,task_time_minutes,AI,23.0,20.6913,25.501,8,2.90e-05
+1.pdf,task_time_minutes,No AI,24.6923,21.6913,27.5404,8,2.90e-05
+1.pdf,effect_sd,Task Time,0.2407,-0.3177,0.7992,7,8.88e-16
+1.pdf,effect_sd,Quiz Score,0.6977,0.1712,1.2243,7,8.88e-16
+2601.20245v3.pdf,task_time_minutes,AI,23.0,20.6913,25.501,8,2.90e-05
+2601.20245v3.pdf,task_time_minutes,No AI,24.6923,21.6913,27.5404,8,2.90e-05
+2601.20245v3.pdf,effect_sd,Task Time,0.2407,-0.3177,0.7992,7,8.88e-16
+2601.20245v3.pdf,effect_sd,Quiz Score,0.6977,0.1712,1.2243,7,8.88e-16

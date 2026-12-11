@@ -1,0 +1,16 @@
+statistic,value
+n_treated,25
+n_control,26
+mean_treated,23.160000
+mean_control,24.692308
+sd_treated,6.335614
+sd_control,7.755098
+diff_control_minus_treated,1.532308
+p_ttest_pooled,0.444424
+effect_sd_ols,0.216839
+effect_sd_ols_se,0.281253
+effect_sd_ols_ci_low,-0.348360
+effect_sd_ols_ci_high,0.782038
+cohen_d_pooled,0.215958
+diag_p_welch,0.442711
+diag_p_mannwhitney,0.466248
